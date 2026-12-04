@@ -1,0 +1,20 @@
+{
+  "name": "moyopy",
+  "package": "moyopy",
+  "version": "1.0.0",
+  "title": "مكتبة moyopy — مكتبة moyopy للغة APL للغة APL",
+  "description": "مكتبة moyopy للغة APL. كلمات عربية للغة APL تلف حزمة moyopy.",
+  "entry": "moyopy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "moyopy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "moyopy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-moyopy"
+}
