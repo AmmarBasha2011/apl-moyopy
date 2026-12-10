@@ -3,7 +3,7 @@
  "package": "moyopy",
  "version": "1.0.0",
  "title": "مكتبة moyopy للغة APL",
- "description": "مكتبة moyopy للغة APL. كلمات عربية للغة APL تلف حزمة moyopy.",
+ "description": "حسابات التماثل البلوري بأسماء عربية: الأصناف الحسابية وتحويلها إلى JSON.",
  "entry": "moyopy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
